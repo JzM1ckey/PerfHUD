@@ -1,5 +1,25 @@
 # Changelog
 
+## 1.9 (35)
+
+### English
+
+- New glass status-bar panel with live CPU, GPU, RAM and temperature readings and a smooth open/close animation. It has switches for FPS, HUD lock and the focused game.
+- The HUD now appears and hides with a soft spring animation; load bars animate smoothly and stay crisp at any size.
+- Optional mini history graphs show the last minute of a metric instead of its bar. Turn them on separately for CPU, GPU, RAM, TEMP and PWR.
+- Global shortcut ⌃⌥⌘H shows or hides the HUD from any app; it can be turned off in Settings.
+- Smoother switching between Settings sections; the live preview no longer shows a scroll bar.
+- Lighter GPU polling and fewer interface updates when readings don’t change.
+
+### Українська
+
+- Нова скляна панель під іконкою в рядку меню: поточні CPU, GPU, RAM і температура, плавне відкриття й закриття, перемикачі FPS, фіксації HUD і гри у фокусі.
+- HUD з’являється і ховається з м’якою пружною анімацією. Смужки навантаження рухаються плавно й лишаються чіткими за будь-якого розміру.
+- Мініграфіки історії показують останню хвилину показника замість смужки. Їх можна вмикати окремо для CPU, GPU, RAM, TEMP і PWR.
+- Глобальне скорочення ⌃⌥⌘H показує або ховає HUD з будь-якого застосунку. Його можна вимкнути в налаштуваннях.
+- Плавніше перемикання розділів налаштувань. У живому перегляді більше немає смуги прокрутки.
+- Легше опитування GPU і менше оновлень інтерфейсу, коли показники не змінюються.
+
 ## 1.8 (34)
 
 ### English

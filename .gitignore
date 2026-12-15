@@ -4,8 +4,10 @@ PerfHUD.app/
 
 # macOS
 .DS_Store
+.local-signing/
 
 # Local development sources
 PerfHUD.swift
+Sources/
 PerfHUD.backup-*.swift
 build_app.sh

@@ -7,7 +7,7 @@
 <p align="center">Live system metrics, game FPS, and frame times in a compact macOS overlay.</p>
 
 <p align="center">
-  <a href="https://github.com/JzM1ckey/PerfHUD/releases/download/v1.8.0/PerfHUD-1.8.zip"><strong>Download PerfHUD 1.8 (34) · Завантажити</strong></a>
+  <a href="https://github.com/JzM1ckey/PerfHUD/releases/download/v1.9.0/PerfHUD-1.9.zip"><strong>Download PerfHUD 1.9 (35) · Завантажити</strong></a>
   · <a href="#english">English</a>
   · <a href="#українська">Українська</a>
 </p>
@@ -26,6 +26,7 @@ PerfHUD places live performance metrics in a compact, draggable desktop overlay 
 - Automatic game detection or manual app lists; FPS from the game window or display.
 - HUD controls for size, opacity, color, metrics, and window behavior.
 - Liquid Glass Studio settings with system accent colors, live HUD previews, and editable slider percentages.
+- Glass status-bar panel with live readings and quick switches; optional per-metric mini history graphs; global shortcut ⌃⌥⌘H.
 - Refresh rate, launch at login, temperature units, and English/Ukrainian language.
 
 ### Requirements
@@ -36,7 +37,7 @@ PerfHUD places live performance metrics in a compact, draggable desktop overlay 
 
 ### Install
 
-Download `PerfHUD-1.8.zip` from [release v1.8.0](https://github.com/JzM1ckey/PerfHUD/releases/tag/v1.8.0) on the [Releases](https://github.com/JzM1ckey/PerfHUD/releases) page, unzip it, and move `PerfHUD.app` to Applications. If macOS blocks the app, open it from Finder using Control-click → Open.
+Download `PerfHUD-1.9.zip` from [release v1.9.0](https://github.com/JzM1ckey/PerfHUD/releases/tag/v1.9.0) on the [Releases](https://github.com/JzM1ckey/PerfHUD/releases) page, unzip it, and move `PerfHUD.app` to Applications. If macOS blocks the app, open it from Finder using Control-click → Open.
 
 See [Changelog](CHANGELOG.md) for release history.
 
@@ -58,6 +59,7 @@ PerfHUD показує поточні показники у компактном
 - Автовизначення ігор або власний список; FPS із вікна гри чи дисплея.
 - Налаштування розміру, прозорості, кольору, показників і поведінки HUD.
 - Налаштування Liquid Glass Studio із системним акцентом, переглядом HUD і редагованими відсотками повзунків.
+- Скляна панель у рядку меню з поточними показниками й швидкими перемикачами; мініграфіки історії окремо для кожного показника; глобальне скорочення ⌃⌥⌘H.
 - Інтервал оновлення, запуск під час входу, одиниці температури та мова English/Українська.
 
 ### Вимоги
@@ -68,7 +70,7 @@ PerfHUD показує поточні показники у компактном
 
 ### Встановлення
 
-Завантажте `PerfHUD-1.8.zip` із [релізу v1.8.0](https://github.com/JzM1ckey/PerfHUD/releases/tag/v1.8.0) на сторінці [Releases](https://github.com/JzM1ckey/PerfHUD/releases), розпакуйте архів і перемістіть `PerfHUD.app` до Applications. Якщо macOS блокує застосунок, відкрийте його у Finder через Control-click → Open.
+Завантажте `PerfHUD-1.9.zip` із [релізу v1.9.0](https://github.com/JzM1ckey/PerfHUD/releases/tag/v1.9.0) на сторінці [Releases](https://github.com/JzM1ckey/PerfHUD/releases), розпакуйте архів і перемістіть `PerfHUD.app` до Applications. Якщо macOS блокує застосунок, відкрийте його у Finder через Control-click → Open.
 
 Історія змін — у [Changelog](CHANGELOG.md).
 
